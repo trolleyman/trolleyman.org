@@ -9,6 +9,8 @@ import dissertationPdfUrl from './dissertation/Dissertation.pdf';
 // @ts-ignore
 import hydraImg from './hydra/icon.png?as=picture&format=webp;avif;png&w=300;500;700;1000;';
 // @ts-ignore
+import pdfrondImg from './pdfrond/icon.png?as=picture&format=webp;avif;png&w=300;500;';
+// @ts-ignore
 import ottomanImg from './ottoman/logo.webp?as=picture&format=webp;avif;png&w=300;500;700;1000;';
 // @ts-ignore
 import tutorImg from './tutor/screenshot.png?as=picture&format=webp;avif;png&w=300;500;700;1000;';
@@ -155,6 +157,26 @@ export default function Projects() {
 
       {/* Projects List */}
       <div className={cn('mt-6 flex flex-col gap-12', CONTENT_WIDTH_CLASSES)}>
+        <Project
+          id="proj_pdfrond"
+          title="PDFrond"
+          date="2026"
+          image={{ src: pdfrondImg, alt: 'PDFrond icon', rounded: false, translucent: true }}
+          languages={['Rust']}
+          libraries={['GPUI']}
+          links={[
+            { text: 'Open in browser', to: '/pdfrond/', external: true },
+            {
+              text: 'GitHub',
+              to: 'https://github.com/trolleyman/pdfrond',
+              external: true,
+            },
+            { text: 'Details', to: '/projects/pdfrond' },
+          ]}
+        >
+          Fast, open source, local-first PDF editor for desktop and web.
+        </Project>
+
         <Project
           id="proj_hydra"
           title="Hydra"
