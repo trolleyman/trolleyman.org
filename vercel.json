@@ -4,12 +4,8 @@
   "redirects": [{ "source": "/pdfrond", "destination": "/pdfrond/" }],
   "rewrites": [
     {
-      "source": "/pdfrond/",
-      "destination": "https://trolleyman.github.io/pdfrond/index.html"
-    },
-    {
-      "source": "/pdfrond/:path*",
-      "destination": "https://trolleyman.github.io/pdfrond/:path*"
+      "source": "/pdfrond/(.*)",
+      "destination": "https://trolleyman.github.io/pdfrond/$1"
     }
   ]
 }
