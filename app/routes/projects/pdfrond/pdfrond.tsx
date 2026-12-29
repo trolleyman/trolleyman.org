@@ -65,10 +65,13 @@ export default function PdfrondProject() {
           Features
         </h2>
         <ul className="list-disc space-y-1 pl-6">
-          <li>Highlights, comments, drawing, text boxes and pictures</li>
+          <li>Opens PDFs, pictures, and Word and PowerPoint files</li>
+          <li>
+            Highlights, comments, drawing, shapes, text boxes and pictures
+          </li>
           <li>Forms</li>
-          <li>Reorder, rotate, delete and add pages</li>
-          <li>Move text and images on a page</li>
+          <li>Reorder, rotate, resize, delete and add pages</li>
+          <li>Move text, pictures and shapes, also to other pages</li>
           <li>OCR for scans (English only)</li>
           <li>Signatures: drawn, from a photo, or with a certificate</li>
           <li>Dark mode</li>
